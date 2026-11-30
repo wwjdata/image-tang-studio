@@ -18,16 +18,17 @@ const syne = Syne({
   weight: ["400", "600", "700", "800"],
 });
 
-// TODO: 域名确认购买后，把下面的 isawang.co 占位换成实际域名（计划是 imagetangstudio.com）
+// 域名已购买（2026-11-30，Cloudflare Registrar）
 const SITE_URL = "https://imagetangstudio.com";
+const DESCRIPTION = "Image Tang Studio is a digital visual effects and animation production studio for film and media.";
 
 export const metadata: Metadata = {
   title: "Image Tang Studio",
-  description: "TODO: 一句话公司简介，替换这里。",
+  description: DESCRIPTION,
   metadataBase: new URL(SITE_URL),
   openGraph: {
     title: "Image Tang Studio",
-    description: "TODO: 一句话公司简介，替换这里。",
+    description: DESCRIPTION,
     type: "website",
     url: SITE_URL,
   },

@@ -1,5 +1,5 @@
-// 内容板块占位（对应 isa-wang 里的 Achievements 结构，改名为 Services）
-// TODO: 把下面的分类和条目换成公司真实的服务项目/产品/作品集
+// 内容板块（对应 isa-wang 里的 Achievements 结构，改名为 Services）
+// 分类已按 VFX/动画工作室定下来；具体条目（案例/项目名）等素材/信息到位后替换 TODO
 
 type ServiceItem = {
   title: string;
@@ -15,22 +15,22 @@ type ServiceCategory = {
 
 const categories: ServiceCategory[] = [
   {
-    id: "service-1",
-    label: "Service One",
+    id: "vfx",
+    label: "Visual Effects",
     index: "01",
-    items: [{ title: "TODO: 服务/产品名称", detail: "TODO: 一句话说明" }],
+    items: [{ title: "TODO: 代表案例/项目名称", detail: "TODO: 一句话说明" }],
   },
   {
-    id: "service-2",
-    label: "Service Two",
+    id: "animation",
+    label: "Animation",
     index: "02",
-    items: [{ title: "TODO: 服务/产品名称", detail: "TODO: 一句话说明" }],
+    items: [{ title: "TODO: 代表案例/项目名称", detail: "TODO: 一句话说明" }],
   },
   {
-    id: "service-3",
-    label: "Service Three",
+    id: "post",
+    label: "Compositing & Post-Production",
     index: "03",
-    items: [{ title: "TODO: 服务/产品名称", detail: "TODO: 一句话说明" }],
+    items: [{ title: "TODO: 代表案例/项目名称", detail: "TODO: 一句话说明" }],
   },
 ];
 

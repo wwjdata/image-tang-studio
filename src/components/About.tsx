@@ -1,6 +1,6 @@
 import Image from "next/image";
 
-// TODO: 把下面的公司介绍文字、统计数字换成真实内容
+// TODO: 换成真实素材图；Founded/Based in 两个数字需要你提供
 
 export default function About() {
   return (
@@ -42,18 +42,22 @@ export default function About() {
 
             <div className="space-y-5 text-[rgba(238,235,228,0.55)] leading-relaxed text-[15px] max-w-lg">
               <p>
-                TODO：公司是做什么的，一两句概括主营业务。
+                Image Tang Studio is a digital visual effects and animation
+                production studio, creating imagery for film, television, and
+                commercial media.
               </p>
               <p>
-                TODO：补充第二段，比如团队背景、服务方式或理念。
+                From compositing and CG animation to full sequence production,
+                we work closely with directors and studios to bring complex
+                visual ideas to the screen.
               </p>
             </div>
 
-            {/* Stats — 占位，替换成真实数字/标签 */}
+            {/* Stats — 数字待你提供，先留占位 */}
             <div className="mt-16 grid grid-cols-2 gap-0 border-t border-white/8 pt-10">
               {[
                 { number: "TODO", label: "Founded" },
-                { number: "TODO", label: "Location" },
+                { number: "TODO", label: "Based in" },
               ].map((stat) => (
                 <div key={stat.label} className="pr-8">
                   <div className="font-display font-bold text-3xl text-[#eeebe4] mb-2">

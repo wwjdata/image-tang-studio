@@ -1,7 +1,6 @@
 import Image from "next/image";
 
-// TODO: 把下面的 tagline / 分类标签换成真实的公司定位描述，
-// 并把背景图换成 "/photos/hero.jpg"（放进 public/photos/ 后删掉 unoptimized）
+// TODO: 把背景图换成真实素材（放进 public/photos/ 后删掉 unoptimized）
 
 export default function Hero() {
   return (
@@ -36,8 +35,7 @@ export default function Hero() {
 
         <div className="relative z-10 max-w-3xl">
           <p className="animate-fade-in-up font-label text-[14px] tracking-[0.4em] uppercase text-[#c9a96e] mb-6">
-            {/* TODO: 行业/定位标签，如 "Creative Studio / Est. 2026" */}
-            Creative Studio
+            Digital VFX &amp; Animation Studio
           </p>
 
           <h1 className="animate-fade-in-up animation-delay-200 font-display font-bold leading-[0.9] tracking-tight mb-6 md:mb-8 text-[#eeebe4]"
@@ -48,8 +46,7 @@ export default function Hero() {
           <div className="animate-fade-in-up animation-delay-400 flex items-center gap-4">
             <div className="w-8 h-px bg-[#c9a96e]" />
             <p className="font-label text-[13px] tracking-[0.3em] uppercase text-[rgba(238,235,228,0.5)]">
-              {/* TODO: 一句话 tagline，替换这里 */}
-              Tagline Placeholder
+              Visual Effects &nbsp;·&nbsp; Animation &nbsp;·&nbsp; Compositing
             </p>
           </div>
         </div>
